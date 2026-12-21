@@ -7,7 +7,7 @@
 
 | # | Quote post | Target answered | Play code |
 |---|------------|-----------------|-----------|
-| 1 | pending | quoted make.fun pool post | pending |
-| 2 | pending | quoted make.fun pool post | pending |
-| 3 | pending | quoted make.fun pool post | pending |
-| 4 | pending | quoted make.fun pool post | pending |
+| 1 | https://x.com/Albertardira_/status/2134806111563997218 | quoted make.fun pool post | makefun-pelican-nomad-radish |
+| 2 | https://x.com/Albertardira_/status/2134806590960414984 | quoted make.fun pool post | makefun-stairs-cupola-outpost |
+| 3 | https://x.com/Albertardira_/status/2134806892480495988 | quoted make.fun pool post | makefun-rocket-sloop-macaroni |
+| 4 | https://x.com/Albertardira_/status/2134807131585171594 | quoted make.fun pool post | makefun-calendar-arch-outlet |

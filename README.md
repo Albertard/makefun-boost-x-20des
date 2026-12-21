@@ -13,7 +13,12 @@ on every make.fun post answered.
 
 ## Posts
 
-Filled in after posting; see `POSTS.json` and `EVIDENCE.md`.
+1. https://x.com/Albertardira_/status/2134806111563997218
+2. https://x.com/Albertardira_/status/2134806590960414984
+3. https://x.com/Albertardira_/status/2134806892480495988
+4. https://x.com/Albertardira_/status/2134807131585171594
+
+See `POSTS.json` and `EVIDENCE.md`.
 
 ## Program
 
